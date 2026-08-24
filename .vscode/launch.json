@@ -6,6 +6,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "LatencyClient",
+            "request": "launch",
+            "mainClass": "LatencyClient",
+            "projectName": "API_Latencia_Minima_da597004"
+        },
+        {
+            "type": "java",
             "name": "LatencyServer",
             "request": "launch",
             "mainClass": "LatencyServer",
